@@ -18,17 +18,7 @@ product.forEach (function(product){
 
 /*add to cart*/
 
-/*let totalitems = 0 ;
-let buttons = document.querySelectorAll(".btn");
-    buttons.forEach(function(button){
-    button.addEventListener("click",function(){
-         totalitems ++;
-        document.getElementById("count").textContent = totalitems;
 
-    }
-
-);
-});*/
 
 
 let showdetails = document.querySelectorAll(".details");
@@ -115,29 +105,7 @@ document.querySelectorAll(".product").forEach((product) => {
 
 updateCartCount();
 
-/*let cart = [];
 
-document.querySelectorAll(".product").forEach((product) => {
-
-    let button = product.querySelector(".btn");
-
-    button.addEventListener("click", () => {
-
-        let name = product.querySelector("h3").innerText;
-        let price = product.querySelector(".price").innerText;
-
-        cart.push({
-            name: name,
-            price: price
-        });
-
-        document.getElementById("count").innerText = cart.length;
-
-        console.log("Cart Products:", cart);
-
-    });
-
-});*/
 
 document.querySelectorAll(".like-btn").forEach((button) => {
 
