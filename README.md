@@ -1,3 +1,4 @@
+
 # 👟 Footwear Website
 
 ## 📌 Project Overview
@@ -25,3 +26,5 @@ This project helped me practise frontend development and create an attractive, u
 Jyothi Alawala
 
 [GitHub](https://github.com/alawalajyothi) | [LinkedIn](https://www.linkedin.com/in/jyothi-alawala-8b15533aa/)
+
+<img width="945" height="501" alt="Screenshot 2026-11-12 135451" src="https://github.com/user-attachments/assets/6aaad9e2-f1b2-476f-8c69-61a3824342df" />
